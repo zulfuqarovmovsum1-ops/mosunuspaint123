@@ -1,0 +1,6 @@
+{
+  "name": "MOSUNUS PAINT",
+  "description": "Professional digital drawing and painting studio with a full brush engine, layered compositing, color tools, frame-by-frame animation, IndexedDB project storage, and Gemini AI drawing assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
